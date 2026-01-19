@@ -1,0 +1,5 @@
+
+{
+  "name": "Akyni Secure P2P Messenger",
+  "description": "A self-contained, high-security P2P messaging application using WebRTC and AES-256 encryption. Features ephemeral messages and a panic button."
+}
